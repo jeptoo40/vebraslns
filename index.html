@@ -1,45 +1,676 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="VEBRA TECH SOLUTIONS - IT Solutions, Software Development, Cybersecurity, IT Consulting">
-    <title>VEBRA TECH SOLUTIONS</title>
-    <link rel="stylesheet" href="index.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="logo2.jpg" type="logo2/png">
+  <meta name="google-site-verification" content="BPXcR90OPJLFtoelbPld15QPGLj3ik8AlJ4c1NGrg3g" />
+  <meta name="description" content="Salpan - Empowering Business with Software,  Salpan builds custom software for startups and enterprises. Scalable, modern apps that drive results." />
+  <meta name="keywords" content="Salpan, Software Development, Custom Software, UI/UX Designing, CRM,Tech Kenya, Tech Nigeria, Web Development, Mobile Apps" />
+  <meta name="author" content="Salpan Team">
+  <meta name="robots" content="index, follow">
+  <title> Vebra - Empowering Business with Software Solutions</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+       font-family: 'Inter', sans-serif; 
+    
+      }
+
+
+
+    
+
+.footer {
+    background: #05182b;
+    color: #fff;
+    padding: 40px 20px 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .footer-column {
+    flex: 1;
+    min-width: 220px;
+    margin: 15px;
+  }
+  
+  .footer-column h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 5px;
+  }
+  
+  .footer-column ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-column ul li {
+    margin: 8px 0;
+  }
+  
+  .footer-column ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .footer-column ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  .newsletter-form {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .newsletter-form input {
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    flex: 1;
+  }
+  
+  .newsletter-form button {
+    background: #ff9900;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #003366;
+    font-weight: bold;
+  }
+  
+  .newsletter-form button:hover {
+    background: #e68a00;
+  }
+  .social-icons {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    
+    justify-content: center;
+  }
+  
+  .social-icons a {
+    font-size: 22px;
+    color: #fff;
+    background: #004080;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.3s;
+  
+  }
+  
+  .social-icons a:hover {
+    background: #ff9900;
+    color: #003366;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    margin-top: 30px;
+    padding-top: 15px;
+    font-size: 14px;
+  }
+  
+  .footer-links a {
+    color: #ffcc00;
+    margin: 0 5px;
+    text-decoration: none;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  </style>
 </head>
-<body>
-    <header>
-        <nav>
-            <div class="logo">
-                <img src="logo2.jpg" alt="logo2.png">
-            </div>
-            <ul class="nav-links">
-               <li><a href="index.html">Home</a></li>
-                <li><a href="VIRA about us.html">About Us</a></li>
-                <li><a href="VIBRA portfolio.html">Portfolio</a></li>
-                <li><a href="VIBRA contacts.html">Contact</a></li>
-                
-            </ul>
-        </nav>
-    </header>
+<body class="bg-gray-900 text-white">
+  <script>AOS.init();</script>
+  <header class="bg-white sticky top-0 z-50 shadow-lg">
 
-    
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Innovative IT Solutions for Your Business Growth</h1>
-            <p>Your trusted partner in software development, cybersecurity, and IT consulting</p>
-       
-            <a href="VIBRA services.html" class="cta-button">Explore Our Services</a>
-            
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+  
+     
+      <div class="flex items-center space-x-2">
+        <img src="logo2.jpg" alt="VEBRA Logo" class="h-20 w-20 rounded-full object-cover shadow-lg">
+        <h1 class="text-2xl font-bold text-teal-500">Vebra</h1>
+      </div>
+  
+      
+    <nav class="flex-1 flex justify-center">
+      <ul class="flex space-x-10 text-gray-700 font-medium">
+        <li><a href="#about" class="hover:text-teal-500 transition">About</a></li>
+        <li><a href="#services" class="hover:text-teal-500 transition">Services</a></li>
+        <li><a href="#prototypes" class="hover:text-teal-500 transition">Prototypes</a></li>
+        <li><a href="#pricing" class="hover:text-teal-500 transition">Pricing</a></li>
+      </ul>
+    </nav>
+
+  
+    </div>
+  
+  </header>
+  
+
+<!-- Hero Section -->
+<section id="home" class="bg-white py-16">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-10">
+
+    <!-- LEFT: Text Content -->
+    <div class="md:w-1/2 space-y-6">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
+        Cutting-Edge Tech Solutions
+      </h2>
+
+      <p class="text-gray-600 text-lg md:text-xl leading-relaxed">
+        We help organizations transform their ideas into powerful digital solutions through modern software 
+        development, secure infrastructure, and forward-thinking IT strategies.At VEBRA TECH SOLUTIONS, we are driven by innovation and passion for technology. Our goal is to provide cutting-edge IT solutions tailored to help businesses succeed in a digital-first world. We specialize in software development, cybersecurity, IT consulting, and much more.
+      </p>
+
+      <div class="flex flex-wrap gap-4">
+        <a href="#contact" class="bg-teal-500 hover:bg-teal-600 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 shadow-md hover:shadow-lg">
+          Get Started
+        </a>
+        <a href="#services" class="border border-teal-500 text-teal-500 px-6 py-3 rounded-lg font-semibold hover:bg-teal-50 transition-all duration-300">
+          Learn More
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT: Image -->
+    <div class="md:w-1/2">
+      <img src="images.jpeg" alt="Tech Solutions" class="rounded-xl shadow-xl w-full object-cover transform hover:scale-105 transition-transform duration-500">
+    </div>
+
+  </div>
+</section>
 
 
+
+<section id="about" class="py-20 bg-dark-100">
+  <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-start gap-12">
+
+    <!-- Left Side (Counters) -->
+    <div class="md:w-1/2 grid grid-cols-2 gap-6 text-center">
+      <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+        <h4 class="text-4xl font-bold text-teal-400 counter" data-target="120">0</h4>
+        <p class="text-gray-300 mt-2">Web Development</p>
+      </div>
+
+      <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+        <h4 class="text-4xl font-bold text-teal-400 counter" data-target="95">0</h4>
+        <p class="text-gray-300 mt-2">App Development</p>
+      </div>
+
+      <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+        <h4 class="text-4xl font-bold text-teal-400 counter" data-target="150">0</h4>
+        <p class="text-gray-300 mt-2">Web Maintenance</p>
+      </div>
+
+      <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+        <h4 class="text-4xl font-bold text-teal-400 counter" data-target="110">0</h4>
+        <p class="text-gray-300 mt-2">Graphic Design</p>
+      </div>
+    </div>
+
+    <!-- Right Side (Industries) -->
+    <div class="md:w-1/2">
+      <h3 class="text-3xl font-bold text-white mb-8">Industries We Serve</h3>
+
+      <div class="grid sm:grid-cols-2 gap-6">
+
+        <div class="bg-gray-900 p-5 rounded-lg shadow-lg" data-aos="fade-right">
+          <h4 class="text-lg font-semibold mb-2">Healthcare</h4>
+          <p class="text-gray-400 text-sm">Building patient-centric platforms for hospitals, clinics, and healthtech startups.</p>
         </div>
-        
-    </section>
 
+        <div class="bg-gray-900 p-5 rounded-lg shadow-lg" data-aos="fade-up">
+          <h4 class="text-lg font-semibold mb-2">Finance</h4>
+          <p class="text-gray-400 text-sm">Secure fintech apps, automation tools, and data-driven dashboards.</p>
+        </div>
+
+        <div class="bg-gray-900 p-5 rounded-lg shadow-lg" data-aos="fade-left">
+          <h4 class="text-lg font-semibold mb-2">Education</h4>
+          <p class="text-gray-400 text-sm">E-learning platforms and academic management systems.</p>
+        </div>
+
+        <div class="bg-gray-900 p-5 rounded-lg shadow-lg" data-aos="fade-right">
+          <h4 class="text-lg font-semibold mb-2">Agriculture</h4>
+          <p class="text-gray-400 text-sm">Smart farming dashboards and supply chain optimization.</p>
+        </div>
+
+        <div class="bg-gray-900 p-5 rounded-lg shadow-lg" data-aos="fade-up">
+          <h4 class="text-lg font-semibold mb-2">Logistics</h4>
+          <p class="text-gray-400 text-sm">Fleet management and warehouse automation solutions.</p>
+        </div>
+
+        <div class="bg-gray-900 p-5 rounded-lg shadow-lg" data-aos="fade-left">
+          <h4 class="text-lg font-semibold mb-2">Retail & eCommerce</h4>
+          <p class="text-gray-400 text-sm">Custom e-commerce platforms and POS integrations.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+ <!-- Services Section -->
+ <section id="services" class="py-20 bg-gray-900 bg-cover bg-center bg-no-repeat flex items-center justify-center text-center bg-gradient-to-b " style="background-image: url('ing1s.jpg');">
+  <div class="max-w-6xl mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-10 text-green-500">Our Services</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Service Item -->
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up">
+        <h4 class="text-xl font-semibold mb-2 text-white">Feature Development</h4>
+        <p class="text-gray-400">We help design, develop and integrate features tailored to business goals.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up">
+        <h4 class="text-xl font-semibold mb-2 text-white">Logo Design</h4>
+        <p class="text-gray-400">Bringing ideas to life through design. Every pixel, every color, tells a story. 💡✨ #GraphicDesign #Creativity.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up">
+        <h4 class="text-xl font-semibold mb-2 text-white">Data Analytics</h4>
+        <p class="text-gray-400">Unlock valuable insights from your data. We provide expert data analytics services to help you make informed, data-driven decisions.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-right">
+        <h4 class="text-xl font-semibold mb-2 text-white">Software Development</h4>
+        <p class="text-gray-400">We build custom software solutions that cater to your specific business needs, using the latest technologies to ensure efficiency and scalability.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-left">
+        <h4 class="text-xl font-semibold mb-2 text-white">Web & Mobile App Development</h4>
+        <p class="text-gray-400">We make comprehensive platforms to our Users.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-right">
+        <h4 class="text-xl font-semibold mb-2 text-white">Video Editing</h4>
+        <p class="text-gray-400">We are passionate about accurate and efficient vidiography and editing services.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-left">
+        <h4 class="text-xl font-semibold mb-2 text-white">Machine Maintainance</h4>
+        <p class="text-gray-400">We do Machine Maintainance services.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  
+
+
+
+  <!-- Prototypes Section -->
+  <section id="prototypes" class="py-20 bg-white text-green-900">
+    <div class="max-w-6xl mx-auto px-4">
+      
+      <h3 class="text-3xl font-bold text-center mb-10 relative inline-block">
+        Explore Our Insights
+        <span class="block w-20 h-1 bg-green-600 mx-auto mt-3"></span>
+      </h3>
+  
+      <div class="grid md:grid-cols-3 gap-8">
+      <!-- Prototype Item -->
+      <div class="bg-gray-100 p-6 rounded shadow" data-aos="fade-up">
+        <h4 class="font-semibold text-xl mb-2">Car Hire</h4>
+        <p class="text-gray-600 mb-4">Car Brands user Profile and booking where clients explore and choose the varieties of cars and select the car they want .</p>
+        <a href="http://brendadesigns.infinityfreeapp.com/" target="_blank" class="text-teal-600 hover:underline">View Insights</a>
+      </div>
+
+
+      <div class="bg-gray-100 p-6 rounded shadow" data-aos="fade-up" data-aos-delay="200">
+        <h4 class="font-semibold text-xl mb-2">Restaurant</h4>
+        <p class="text-gray-600 mb-4">It is a rescreational resort  designed as a serene outdoor space that blends authentic African cuisine with modern hospitality and wellness facilities.</p>
+        <a href="https://vietgardens.co.ke/" target="_blank" class="text-teal-600 hover:underline">View Insights</a>
+      </div>
+
+
+
+
+
+
+      <div class="bg-gray-100 p-6 rounded shadow" data-aos="fade-up" data-aos-delay="100">
+        <h4 class="font-semibold text-xl mb-2">Eyecare</h4>
+        <p class="text-gray-600 mb-4">Shows the Perfomance of a Hospital System here patience book for the services they need and have good interaction with the doctors .</p>
+        <a href="https://eyecare.wuaze.com" target="_blank" class="text-teal-600 hover:underline">View Insights</a>
+      </div>
+
+
+      <div class="bg-gray-100 p-6 rounded shadow" data-aos="fade-up" data-aos-delay="200">
+        <h4 class="font-semibold text-xl mb-2">Dental Clinic</h4>
+        <p class="text-gray-600 mb-4">The clinic focuses on utilizing modern, high-quality technology for services like teeth whitening and dental implants, and is open throughout the week.</p>
+        <a href="https://goldentoakdentalcare.co.ke/" target="_blank" class="text-teal-600 hover:underline">View Insights</a>
+      </div>
+
+
+
+      <div class="bg-gray-100 p-6 rounded shadow" data-aos="fade-up" data-aos-delay="200">
+        <h4 class="font-semibold text-xl mb-2">Farm site</h4>
+        <p class="text-gray-600 mb-4">Its a farm website farmers verses customers farmers put there products and customers can see, select and buy what they want.</p>
+        <a href="https://shamba.ct.ws/?i=1" target="_blank" class="text-teal-600 hover:underline">View Insights</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+ 
+<!-- Pricing + Contact Section -->
+<section id="pricing" class="py-20 bg-gray-900">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-start">
+
+    <!-- LEFT: Pricing Plans -->
+    <div>
+      <h3 class="text-3xl font-bold mb-10 text-white">Pricing Plans</h3>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Starter Plan -->
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up">
+          <h4 class="text-xl font-semibold mb-4">Starter</h4>
+          <p class="text-3xl font-bold text-teal-400 mb-4">Ksh 20,000+</p>
+          <ul class="text-gray-300 mb-6 space-y-2">
+            <li>✔ Basic feature integration</li>
+            <li>✔ 2-week delivery</li>
+            <li>✔ Email support</li>
+          </ul>
+          <a href="#contact" class="bg-teal-500 px-4 py-2 rounded hover:bg-teal-600">
+            Get Started
+          </a>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="bg-teal-500 p-6 rounded-lg shadow-lg text-gray-900" data-aos="fade-up" data-aos-delay="100">
+          <h4 class="text-xl font-semibold mb-4">Pro</h4>
+          <p class="text-3xl font-bold mb-4">Ksh 30,000+</p>
+          <ul class="mb-6 space-y-2">
+            <li>✔ Advanced features</li>
+            <li>✔ 4-week delivery</li>
+            <li>✔ Priority support</li>
+          </ul>
+          <a href="#contact" class="bg-gray-900 text-white px-4 py-2 rounded hover:bg-gray-800">
+            Contact Sales
+          </a>
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up" data-aos-delay="200">
+          <h4 class="text-xl font-semibold mb-4">Enterprise</h4>
+          <p class="text-3xl font-bold text-teal-400 mb-4">Custom</p>
+          <ul class="text-gray-300 mb-6 space-y-2">
+            <li>✔ Tailored solutions</li>
+            <li>✔ Dedicated team</li>
+            <li>✔ SLA + 24/7 support</li>
+          </ul>
+          <a href="#contact" class="bg-teal-500 px-4 py-2 rounded hover:bg-teal-600">
+            Request Quote
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RIGHT: Contact Section -->
+    <div id="contact">
+      <h3 class="text-3xl font-bold mb-6 text-white">Let’s Innovate Together</h3>
+
+      <p class="text-gray-300 mb-6">
+        Reach out for Web development, App development, WiFi Installation, Logo Design,
+        and collaboration. We’re always open to new ideas and would love to hear your opinions.
+      </p>
+
+      <form class="bg-gray-800 p-6 rounded-lg shadow-lg space-y-4">
+        <input type="text" placeholder="Your Name"
+        class="w-full p-3 rounded bg-gray-900 text-white border border-gray-700 focus:outline-none focus:border-teal-400">
+
+        <input type="email" placeholder="Your Email"
+        class="w-full p-3 rounded bg-gray-900 text-white border border-gray-700 focus:outline-none focus:border-teal-400">
+
+        <textarea rows="4" placeholder="Your Message"
+        class="w-full p-3 rounded bg-gray-900 text-white border border-gray-700 focus:outline-none focus:border-teal-400"></textarea>
+
+        <button class="w-full bg-teal-500 py-3 rounded-lg hover:bg-teal-600 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+  
     
-    <footer>
-        <p>&copy; 2024 VEBRA TECH SOLUTIONS. All rights reserved.</p>
-    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="bg-gray-900 text-gray-400 text-center py-6 relative"
+        style="background: url('vebra footer.jpg') no-repeat center center; background-size: cover;">
+
+    <div class="footer-container">
+      
+      <div class="footer-column">
+        <h3>Information</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">FAQ's</a></li>
+          <li><a href="#">Resources</a></li>
+          <li><a href="#">Get Us Online</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        
+        </ul>
+      </div>
+  
+   
+      <div class="footer-column">
+        <h3>Need Help?</h3>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+        
+
+          <li><a href="tel:+254724491544"class="underline hover:text-white">+254 724491544</a></li>
+          <li><a href="tel:+254745366123" class="underline hover:text-white">+254 745 366123</a></li>
+          <li><a href="tel::+254 712 345678" class="underline hover:text-white">+254 712 345678</a></li>
+          
+          <li><a href="mailto:jeptookorir56@gmail.com">Email Us:jeptookorir56@gmail.com</a></li>
+        
+
+          
+        </ul>
+      </div>
+  
+      
+      <div class="footer-column">
+        <h3>Subscribe to our Newsletter</h3>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Email address" required>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+
+   <div class="social-icons">
+    <a href="#"><i class='bx bxl-facebook'></i></a>
+    <a href="#"><i class='bx bxl-instagram'></i></a>
+    <a href="#"><i class='bx bxl-twitter'></i></a>
+    <a href="#"><i class='bx bxl-linkedin'></i></a>
+    <a href="#"><i class='bx bxl-whatsapp'></i></a>
+  </div>
+    <div class="footer-bottom">
+        <p>&copy; 2024 Vebra. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+
+  
+
+<div id="bookingModal" class="fixed inset-0 bg-black bg-opacity-70 hidden items-center justify-center z-50">
+  <div class="bg-gray-900 text-white rounded-xl shadow-xl w-full max-w-md p-6 relative">
+   
+    <button onclick="closeBooking()" class="absolute top-3 right-3 text-gray-400 hover:text-white text-2xl">&times;</button>
+    
+    <h2 class="text-2xl font-bold mb-4 text-center">Book a Session</h2>
+
+    <form id="bookingForm" class="space-y-4">
+      <input type="text" name="name" placeholder="Your Name" required class="w-full p-3 rounded bg-gray-800 border border-gray-700 focus:ring-2 focus:ring-teal-400" />
+      
+      <input type="email" name="email" placeholder="Your Email" required class="w-full p-3 rounded bg-gray-800 border border-gray-700 focus:ring-2 focus:ring-teal-400" />
+      
+      <input type="date" name="date" required class="w-full p-3 rounded bg-gray-800 border border-gray-700 focus:ring-2 focus:ring-teal-400" />
+      
+      <input type="time" name="time" required class="w-full p-3 rounded bg-gray-800 border border-gray-700 focus:ring-2 focus:ring-teal-400" />
+
+      <select name="service" required class="w-full p-3 rounded bg-gray-800 border border-gray-700 focus:ring-2 focus:ring-teal-400">
+        <option value="">-- Select Service --</option>
+        <option value="Software Consultation">Software Consultation</option>
+        <option value="Custom Development">Custom Development</option>
+        <option value="Custom Development">Web & Mobile App Development</option>
+        <option value="Custom Development">Cloud & DevOps Services</option>
+        <option value="Custom Development">Case Study Integration</option>
+        <option value="UI/UX Design">UI/UX Design</option>
+      </select>
+
+      <button type="submit" class="w-full bg-teal-500 hover:bg-teal-600 font-bold py-3 rounded transition">
+        Book Now
+      </button>
+    </form>
+
+    <p id="bookingMsg" class="text-center mt-3 text-sm"></p>
+  </div>
+</div>
+
+<script>
+  const bookingModal = document.getElementById("bookingModal");
+  const bookingForm = document.getElementById("bookingForm");
+  const bookingMsg  = document.getElementById("bookingMsg");
+  const bookNowBtn   = document.getElementById("bookNowBtn");
+
+  bookNowBtn.addEventListener("click", () => {
+    bookingModal.classList.remove("hidden");
+    bookingModal.classList.add("flex");
+  });
+
+  function closeBooking() {
+    bookingModal.classList.remove("flex");
+    bookingModal.classList.add("hidden");
+  }
+  bookingForm.addEventListener("submit", async function (e) {
+  e.preventDefault();
+  bookingMsg.textContent = "Submitting...";
+  bookingMsg.style.color = "yellow";
+
+  const formData = new FormData(bookingForm);
+
+
+
+
+
+
+
+  
+
+  try {
+    const response = await fetch("bookings.php", {
+      method: "POST",
+      body: formData,
+    });
+
+    const raw = await response.text(); 
+    console.log("RAW response:", raw);
+
+    let data;
+    try {
+      data = JSON.parse(raw); 
+    } catch (err) {
+      bookingMsg.textContent = "Server returned invalid JSON: " + raw.slice(0, 100);
+      bookingMsg.style.color = "red";
+      return;
+    }
+
+    if (data.success) {
+      bookingMsg.textContent = data.message;
+      bookingMsg.style.color = "lightgreen";
+      bookingForm.reset();
+    } else {
+      bookingMsg.textContent = data.message;
+      bookingMsg.style.color = "red";
+    }
+  } catch (error) {
+    bookingMsg.textContent = "Error: " + error.message;
+    bookingMsg.style.color = "red";
+  }
+});
+
+</script>
+<script>
+  const counters = document.querySelectorAll('.counter');
+  
+  counters.forEach(counter => {
+    counter.innerText = '0';
+  
+    const updateCounter = () => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+  
+      const increment = target / 100;
+  
+      if (count < target) {
+        counter.innerText = `${Math.ceil(count + increment)}`;
+        setTimeout(updateCounter, 20);
+      } else {
+        counter.innerText = target + "+";
+      }
+    };
+  
+    updateCounter();
+  });
+  </script>
+
+
 </body>
 </html>
